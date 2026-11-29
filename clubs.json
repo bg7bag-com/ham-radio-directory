@@ -746,5 +746,49 @@
     "language": "English",
     "verified": "2026-11",
     "source": "email"
+  },
+  {
+    "name": "Johannesburg Amateur Radio Club",
+    "category": "club",
+    "country": "South Africa",
+    "region": "Gauteng",
+    "website": "https://www.zs6tj-club.co.za/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email"
+  },
+  {
+    "name": "Spen Valley Amateur Radio Society",
+    "category": "club",
+    "country": "United Kingdom",
+    "region": "West Yorkshire",
+    "website": "https://svars.org.uk/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email"
+  },
+  {
+    "name": "Marlborough Amateur Radio Club",
+    "category": "club",
+    "country": "New Zealand",
+    "region": "Marlborough",
+    "website": "https://zl2ks.org.nz/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email"
+  },
+  {
+    "name": "Klub Krótkofalowców SP7KZK",
+    "category": "club",
+    "country": "Poland",
+    "region": "Łódź Voivodeship",
+    "website": "https://sp7kzk.pzk.pl",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email"
   }
 ]
