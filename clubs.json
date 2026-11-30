@@ -790,5 +790,60 @@
     "language": "English",
     "verified": "2026-11",
     "source": "email"
+  },
+  {
+    "name": "SK3EX Mountain Radio Explorers",
+    "category": "club",
+    "country": "Sweden",
+    "region": "Jämtland",
+    "website": "https://www.sk3ex.org/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email"
+  },
+  {
+    "name": "Chalmers Amateur Radio Club (SK6AB)",
+    "category": "club",
+    "country": "Sweden",
+    "region": "Västra Götaland",
+    "website": "https://sk6ab.se",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email"
+  },
+  {
+    "name": "USKA Sektion FACB (HB9BSL)",
+    "category": "club",
+    "country": "Switzerland",
+    "region": "Basel-Stadt",
+    "website": "https://facb.ch",
+    "contact_page": null,
+    "language": "German",
+    "verified": "2026-11",
+    "source": "email"
+  },
+  {
+    "name": "Sandton Amateur Radio Club",
+    "category": "club",
+    "country": "South Africa",
+    "region": "Gauteng",
+    "website": "https://www.zs6stn.org.za",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email"
+  },
+  {
+    "name": "South East Radio Group",
+    "category": "club",
+    "country": "Australia",
+    "region": "South Australia",
+    "website": "https://serg.org.au",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email"
   }
 ]
