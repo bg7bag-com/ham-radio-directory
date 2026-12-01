@@ -955,5 +955,49 @@
     "language": "English",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "ARA - Associação de Radioamadores dos Açores",
+    "category": "club",
+    "country": "Portugal",
+    "region": "Açores",
+    "website": "https://www.cu2ara.com/",
+    "contact_page": null,
+    "language": "Portuguese",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "Federación de Radioaficionados de Cuba",
+    "category": "association",
+    "country": "Cuba",
+    "region": null,
+    "website": "https://www.frcuba.cu/",
+    "contact_page": null,
+    "language": "Spanish",
+    "verified": "2026-12",
+    "source": "form"
+  },
+  {
+    "name": "Skywide Amateur Radio Club",
+    "category": "club",
+    "country": "Canada",
+    "region": "Ontario",
+    "website": "https://www.skywide.ca/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "Karlskrona Radioklubb",
+    "category": "club",
+    "country": "Sweden",
+    "region": "Blekinge",
+    "website": "https://sk7fk.wordpress.com/",
+    "contact_page": null,
+    "language": "Swedish",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
