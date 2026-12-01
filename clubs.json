@@ -763,7 +763,7 @@
     "category": "club",
     "country": "United Kingdom",
     "region": "West Yorkshire",
-    "website": "https://svars.org.uk/",
+    "website": null,
     "contact_page": null,
     "language": "English",
     "verified": "2026-11",
@@ -844,6 +844,116 @@
     "contact_page": null,
     "language": "English",
     "verified": "2026-11",
+    "source": "email"
+  },
+  {
+    "name": "Stenungsunds Amatörradioklubb",
+    "category": "club",
+    "country": "Sweden",
+    "region": null,
+    "website": "https://sk6qa.se",
+    "contact_page": null,
+    "language": "Swedish",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "Winona Amateur Radio Club",
+    "category": "club",
+    "country": "United States",
+    "region": "Minnesota",
+    "website": "https://w0ne.org",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "Cockenzie & Port Seton Amateur Radio Club",
+    "category": "club",
+    "country": "United Kingdom",
+    "region": "East Lothian",
+    "website": "http://www.cpsarc.com",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "Sidmouth Amateur Radio Society",
+    "category": "club",
+    "country": "United Kingdom",
+    "region": "Devon",
+    "website": "http://www.sidmouthars.com",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "Varbergs Sändareammatörer",
+    "category": "club",
+    "country": "Sweden",
+    "region": "Halland",
+    "website": "https://sk6dk.wordpress.com",
+    "contact_page": "https://sk6dk.wordpress.com/kontakta-oss/",
+    "language": "Swedish",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "Ostrowski Klub Krótkofalowców",
+    "category": "club",
+    "country": "Poland",
+    "region": "Wielkopolska",
+    "website": "http://sp3pow.pl",
+    "contact_page": null,
+    "language": "Polish, English",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "HB9EI - USKA Sek. Monte Ceneri",
+    "category": "club",
+    "country": "Switzerland",
+    "region": "Ticino",
+    "website": "https://www.hb9ei.ch",
+    "contact_page": null,
+    "language": "English, German, French, Italian",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "Thames Radio Club Branch 41",
+    "category": "club",
+    "country": "New Zealand",
+    "region": "Waikato",
+    "website": "https://thamesradioclub.net",
+    "contact_page": "https://thamesradioclub.net/#contact",
+    "language": "English",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "Lake Wettern DX Group",
+    "category": "club",
+    "country": "Sweden",
+    "region": "Västra Götaland",
+    "website": "https://www.lwdxg.se",
+    "contact_page": null,
+    "language": "Swedish",
+    "verified": "2026-11",
+    "source": "form"
+  },
+  {
+    "name": "Cape Breton Amateur Radio Club",
+    "category": "club",
+    "country": "Canada",
+    "region": "Nova Scotia",
+    "website": "https://www.cbarc.ca/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
     "source": "email"
   }
 ]
