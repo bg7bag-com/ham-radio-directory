@@ -20,6 +20,7 @@ CATEGORY_ORDER = [
     ("media", "Media"),
     ("personal", "Personal"),
     ("manufacturer", "Manufacturers"),
+    ("digital", "Digital mode communities"),
 ]
 
 MONTHS = ["January", "February", "March", "April", "May", "June",
