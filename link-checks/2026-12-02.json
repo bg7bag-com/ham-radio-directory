@@ -1,0 +1,830 @@
+{
+  "date": "2026-12-02",
+  "origin": {
+    "country": "US",
+    "city": "New York City",
+    "org": "AS394192 Fastly, Inc."
+  },
+  "summary": {
+    "listed": 90,
+    "checked": 88,
+    "live": 85,
+    "unreachable": 3,
+    "no_website": 2
+  },
+  "excluded_held": [
+    "https://sp7kzk.pzk.pl"
+  ],
+  "results": [
+    {
+      "name": "Aberkenfig & District Amateur Radio Club",
+      "country": "United Kingdom",
+      "website": "https://www.aberkenfigradioclub.com",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.aberkenfigradioclub.com",
+      "note": ""
+    },
+    {
+      "name": "Airspy",
+      "country": null,
+      "website": "https://airspy.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://airspy.com/",
+      "note": ""
+    },
+    {
+      "name": "Amateur Radio Daily",
+      "country": "United States",
+      "website": "https://daily.hamweekly.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://daily.hamweekly.com/",
+      "note": ""
+    },
+    {
+      "name": "Amateur Radio NSW",
+      "country": "Australia",
+      "website": "https://www.arnsw.org.au/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://arnsw.org.au/",
+      "note": ""
+    },
+    {
+      "name": "Amateur Radio Victoria",
+      "country": "Australia",
+      "website": "https://amateurradio.com.au",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://amateurradio.com.au",
+      "note": ""
+    },
+    {
+      "name": "AMSAT Deutschland (AMSAT-DL)",
+      "country": "Germany",
+      "website": "https://amsat-dl.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://amsat-dl.org/",
+      "note": ""
+    },
+    {
+      "name": "Angel of the North Amateur Radio Club (MX0GGP)",
+      "country": "United Kingdom",
+      "website": "http://anarc.net/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "http://anarc.net/",
+      "note": ""
+    },
+    {
+      "name": "ARA - Associação de Radioamadores dos Açores",
+      "country": "Portugal",
+      "website": "https://www.cu2ara.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.cu2ara.com/",
+      "note": ""
+    },
+    {
+      "name": "Auckland VHF Group Inc",
+      "country": "New Zealand",
+      "website": "https://aucklandvhf.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://aucklandvhf.org/",
+      "note": ""
+    },
+    {
+      "name": "Backnang (P01) Deutscher Amateur Radio Club",
+      "country": "Germany",
+      "website": "https://www.darc.de/p01",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.darc.de/der-club/distrikte/p/ortsverbaende/01",
+      "note": ""
+    },
+    {
+      "name": "Bioenno Power",
+      "country": null,
+      "website": "https://www.bioennopower.com/",
+      "status": "Unreachable",
+      "http_status": 403,
+      "final_url": "https://www.bioennopower.com/",
+      "note": "checker blocked (HTTP 403)"
+    },
+    {
+      "name": "Burlington County Radio Club",
+      "country": "United States",
+      "website": "https://www.k2td-bcrc.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://sites.google.com/view/k2td-bcrc/home",
+      "note": ""
+    },
+    {
+      "name": "Bury Radio Society",
+      "country": "United Kingdom",
+      "website": "https://www.buryradiosociety.org.uk/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.buryradiosociety.org.uk/",
+      "note": ""
+    },
+    {
+      "name": "Cape Breton Amateur Radio Club",
+      "country": "Canada",
+      "website": "https://www.cbarc.ca/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.cbarc.ca/",
+      "note": ""
+    },
+    {
+      "name": "Capital City Amateur Radio Club (N7RB)",
+      "country": "United States",
+      "website": "https://www.n7rb.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.n7rb.org",
+      "note": ""
+    },
+    {
+      "name": "Central Highlands Amateur Radio Club Inc.",
+      "country": "Australia",
+      "website": "https://charc.org.au/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://charc.org.au/",
+      "note": ""
+    },
+    {
+      "name": "Central New Hampshire Amateur Radio Club",
+      "country": "United States",
+      "website": "https://www.cnharc.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.cnharc.org",
+      "note": ""
+    },
+    {
+      "name": "Chalmers Amateur Radio Club (SK6AB)",
+      "country": "Sweden",
+      "website": "https://sk6ab.se",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://eta.chalmers.se/",
+      "note": ""
+    },
+    {
+      "name": "Cockenzie & Port Seton Amateur Radio Club",
+      "country": "United Kingdom",
+      "website": "http://www.cpsarc.com",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "http://www.cpsarc.com",
+      "note": ""
+    },
+    {
+      "name": "Cowichan Valley Amateur Radio Society",
+      "country": "Canada",
+      "website": "https://www.cvars.ca/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.cvars.ca/",
+      "note": ""
+    },
+    {
+      "name": "Davenport Radio Amateur Club",
+      "country": "United States",
+      "website": "https://drac.club/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://drac.club/",
+      "note": ""
+    },
+    {
+      "name": "Deutscher Amateur-Radio-Club e.V.",
+      "country": "Germany",
+      "website": "https://www.darc.de",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.darc.de/home/",
+      "note": ""
+    },
+    {
+      "name": "DXer.ca",
+      "country": "Canada",
+      "website": "https://dxer.ca/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://dxer.ca/",
+      "note": ""
+    },
+    {
+      "name": "East Kent Radio Society",
+      "country": "United Kingdom",
+      "website": "https://www.g0ekr.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.g0ekr.org",
+      "note": ""
+    },
+    {
+      "name": "East Kootenay Amateur Radio Club",
+      "country": "Canada",
+      "website": "https://ekarc.ca/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://ekarc.ca/",
+      "note": ""
+    },
+    {
+      "name": "Eastern and Mountain District Radio Club Inc",
+      "country": "Australia",
+      "website": "https://www.emdrc.com.au",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.emdrc.com.au",
+      "note": ""
+    },
+    {
+      "name": "Eastern Michigan Amateur Radio Club",
+      "country": "United States",
+      "website": "https://emarc.us",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://emarc.us",
+      "note": ""
+    },
+    {
+      "name": "Federación de Radioaficionados de Cuba",
+      "country": "Cuba",
+      "website": "https://www.frcuba.cu/",
+      "status": "Unreachable",
+      "http_status": null,
+      "final_url": "Remote end closed connection without response",
+      "note": "connection failed: Remote end closed connection without response"
+    },
+    {
+      "name": "Furness Amateur Radio Society",
+      "country": "United Kingdom",
+      "website": "https://fars.org.uk/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://fars.org.uk/",
+      "note": ""
+    },
+    {
+      "name": "HacDC Amateur Radio Club",
+      "country": "United States",
+      "website": "https://www.w3hac.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://w3hac.org/",
+      "note": ""
+    },
+    {
+      "name": "Halkyn Radio Group",
+      "country": "United Kingdom",
+      "website": "https://gw0hrg.uk/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://gw0hrg.uk/",
+      "note": ""
+    },
+    {
+      "name": "Hamilton Amateur Radio Club",
+      "country": "Canada",
+      "website": "https://www.hamiltonarc.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.hamiltonarc.com/",
+      "note": ""
+    },
+    {
+      "name": "Hampden County Radio Association",
+      "country": "United States",
+      "website": "https://www.hcra.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://hcra.org/",
+      "note": ""
+    },
+    {
+      "name": "HB9EI - USKA Sek. Monte Ceneri",
+      "country": "Switzerland",
+      "website": "https://www.hb9ei.ch",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.hb9ei.ch",
+      "note": ""
+    },
+    {
+      "name": "Icelandic Radio Amateurs (ÍRA)",
+      "country": "Iceland",
+      "website": "https://www.ira.is/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.ira.is/",
+      "note": ""
+    },
+    {
+      "name": "ICQ Podcast",
+      "country": "Ireland",
+      "website": "https://www.icqpodcast.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.icqpodcast.com/",
+      "note": ""
+    },
+    {
+      "name": "Johannesburg Amateur Radio Club",
+      "country": "South Africa",
+      "website": "https://www.zs6tj-club.co.za/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.zs6tj-club.co.za/",
+      "note": ""
+    },
+    {
+      "name": "Kalamazoo Amateur Radio Club",
+      "country": "United States",
+      "website": "https://w8vy.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://w8vy.org",
+      "note": ""
+    },
+    {
+      "name": "Karlskrona Radioklubb",
+      "country": "Sweden",
+      "website": "https://sk7fk.wordpress.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://sk7fk.wordpress.com/",
+      "note": ""
+    },
+    {
+      "name": "Lake Wettern DX Group",
+      "country": "Sweden",
+      "website": "https://www.lwdxg.se",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.lwdxg.se",
+      "note": ""
+    },
+    {
+      "name": "Leiston Amateur Radio Club",
+      "country": "United Kingdom",
+      "website": "https://www.larc.org.uk",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.larc.org.uk",
+      "note": ""
+    },
+    {
+      "name": "Lincoln Short-Wave Club",
+      "country": "United Kingdom",
+      "website": "https://g5fz.co.uk/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://g5fz.co.uk/",
+      "note": ""
+    },
+    {
+      "name": "Longmont Amateur Radio Club",
+      "country": "United States",
+      "website": "https://w0eno.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://w0eno.org",
+      "note": ""
+    },
+    {
+      "name": "Lowestoft District & Pye Amateur Radio Club",
+      "country": "United Kingdom",
+      "website": "http://ldparc.co.uk",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.ldparc.co.uk/",
+      "note": ""
+    },
+    {
+      "name": "Marlborough Amateur Radio Club",
+      "country": "New Zealand",
+      "website": "https://zl2ks.org.nz/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://zl2ks.org.nz/wp/",
+      "note": ""
+    },
+    {
+      "name": "Montachusett Amateur Radio Association",
+      "country": "United States",
+      "website": "https://www.w1gz.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.w1gz.org/",
+      "note": ""
+    },
+    {
+      "name": "Nanaimo Amateur Radio Association",
+      "country": "Canada",
+      "website": "https://ve7na.ca/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://ve7na.ca/",
+      "note": ""
+    },
+    {
+      "name": "New Jersey Knights of Columbus Amateur Radio Club",
+      "country": "United States",
+      "website": "https://nj2kc.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://nj2kc.org/",
+      "note": ""
+    },
+    {
+      "name": "New Zealand and Australian Amateur Radio Magazine",
+      "country": "New Zealand",
+      "website": "https://thehamshack.co.nz/pages/new-zealand-and-australian-amateur-radio-magazine-nz",
+      "status": "Unreachable",
+      "http_status": 403,
+      "final_url": "https://thehamshack.co.nz/pages/new-zealand-and-australian-amateur-radio-magazine-nz",
+      "note": "checker blocked (HTTP 403)"
+    },
+    {
+      "name": "North Jersey DX Association",
+      "country": "United States",
+      "website": "https://www.njdxa.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.njdxa.org/",
+      "note": ""
+    },
+    {
+      "name": "Off Grid Ham",
+      "country": null,
+      "website": "https://offgridham.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://offgridham.com/",
+      "note": ""
+    },
+    {
+      "name": "Oldham Amateur Radio Club",
+      "country": "United Kingdom",
+      "website": "http://www.oarc.org.uk/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.oarc.org.uk/",
+      "note": ""
+    },
+    {
+      "name": "OMIK Amateur Radio Association Inc",
+      "country": "United States",
+      "website": "https://omikradio.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.omikradio.org/",
+      "note": ""
+    },
+    {
+      "name": "Ostrowski Klub Krótkofalowców",
+      "country": "Poland",
+      "website": "http://sp3pow.pl",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "http://sp3pow.pl/news.php",
+      "note": ""
+    },
+    {
+      "name": "OV Taubertal-Mitte, P56, DARC e.V.",
+      "country": "Germany",
+      "website": "https://www.p56.de",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://p56.de/",
+      "note": ""
+    },
+    {
+      "name": "PART of Westford",
+      "country": "United States",
+      "website": "https://wb1gof.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://wb1gof.org/",
+      "note": ""
+    },
+    {
+      "name": "Peterborough Amateur Radio Club",
+      "country": "Canada",
+      "website": "https://www.ve3pbo.ca",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.ve3pbo.ca",
+      "note": ""
+    },
+    {
+      "name": "QRM Guru",
+      "country": "Australia",
+      "website": "https://qrm.guru/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://qrm.guru/",
+      "note": ""
+    },
+    {
+      "name": "QRPer",
+      "country": "United States",
+      "website": "https://qrper.com",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://qrper.com",
+      "note": ""
+    },
+    {
+      "name": "Radio Amateur Society of Australia (RASA)",
+      "country": "Australia",
+      "website": "https://vkradioamateurs.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://vkradioamateurs.org/",
+      "note": ""
+    },
+    {
+      "name": "Radio ZL1NZ",
+      "country": "New Zealand",
+      "website": "https://zl1.nz/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://zl1.nz/",
+      "note": ""
+    },
+    {
+      "name": "Rede dos Emissores Portugueses",
+      "country": "Portugal",
+      "website": "https://www.rep.pt",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.rep.pt",
+      "note": ""
+    },
+    {
+      "name": "Rostock-Mitte (V02) Deutscher Amateur Radio Club",
+      "country": "Germany",
+      "website": "https://www.darc.de/der-club/distrikte/v/ortsverbaende/02/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.darc.de/der-club/distrikte/v/ortsverbaende/02/",
+      "note": ""
+    },
+    {
+      "name": "RTL-SDR Blog",
+      "country": null,
+      "website": "https://www.rtl-sdr.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.rtl-sdr.com/",
+      "note": ""
+    },
+    {
+      "name": "Salt Spring Island Amateur Radio Society",
+      "country": "Canada",
+      "website": "https://www.ssiarc.ca/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.ssiarc.ca/",
+      "note": ""
+    },
+    {
+      "name": "Sandton Amateur Radio Club",
+      "country": "South Africa",
+      "website": "https://www.zs6stn.org.za",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.zs6stn.org.za",
+      "note": ""
+    },
+    {
+      "name": "Sidmouth Amateur Radio Society",
+      "country": "United Kingdom",
+      "website": "http://www.sidmouthars.com",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "http://www.sidmouthars.com",
+      "note": ""
+    },
+    {
+      "name": "Singapore Amateur Radio Transmitting Society (SARTS)",
+      "country": "Singapore",
+      "website": "https://sarts.org.sg/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.sarts.org.sg/",
+      "note": ""
+    },
+    {
+      "name": "SK3EX Mountain Radio Explorers",
+      "country": "Sweden",
+      "website": "https://www.sk3ex.org/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.sk3ex.org/",
+      "note": ""
+    },
+    {
+      "name": "Skywide Amateur Radio Club",
+      "country": "Canada",
+      "website": "https://www.skywide.ca/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.skywide.ca/",
+      "note": ""
+    },
+    {
+      "name": "South Bristol Amateur Radio Club",
+      "country": "United Kingdom",
+      "website": "https://www.sbarc.co.uk",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.sbarc.co.uk",
+      "note": ""
+    },
+    {
+      "name": "South Derbyshire & Ashby Woulds Amateur Radio Group",
+      "country": "United Kingdom",
+      "website": "https://www.sdawarg.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.sdawarg.org",
+      "note": ""
+    },
+    {
+      "name": "South East Radio Group",
+      "country": "Australia",
+      "website": "https://serg.org.au",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://serg.org.au",
+      "note": ""
+    },
+    {
+      "name": "South Lyon Area Amateur Radio Club",
+      "country": "United States",
+      "website": "https://www.slaarc.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.slaarc.com/",
+      "note": ""
+    },
+    {
+      "name": "South Plainfield Amateur Radio Club",
+      "country": "United States",
+      "website": "https://www.qsl.net/nj2sp/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.qsl.net/nj2sp/",
+      "note": ""
+    },
+    {
+      "name": "Spen Valley Amateur Radio Society",
+      "country": "United Kingdom",
+      "website": null,
+      "status": "No website",
+      "http_status": null,
+      "final_url": null,
+      "note": "club confirmed it has no website"
+    },
+    {
+      "name": "Stenungsunds Amatörradioklubb",
+      "country": "Sweden",
+      "website": "https://sk6qa.se",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.sk6qa.se/WP/",
+      "note": ""
+    },
+    {
+      "name": "Thames Radio Club Branch 41",
+      "country": "New Zealand",
+      "website": "https://thamesradioclub.net",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://thamesradioclub.net",
+      "note": ""
+    },
+    {
+      "name": "The Providence Radio Association",
+      "country": "United States",
+      "website": "https://w1op.club/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://w1op.club/",
+      "note": ""
+    },
+    {
+      "name": "This Is Amateur Radio",
+      "country": "Australia",
+      "website": "https://thisisamateurradio.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://thisisamateurradio.com/",
+      "note": ""
+    },
+    {
+      "name": "UBA Section KTK, Kortrijk",
+      "country": "Belgium",
+      "website": null,
+      "status": "No website",
+      "http_status": null,
+      "final_url": null,
+      "note": "club confirmed it has no website"
+    },
+    {
+      "name": "UBA Section LGE, Liège",
+      "country": "Belgium",
+      "website": "https://on5vl.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://on5vl.org",
+      "note": ""
+    },
+    {
+      "name": "Ulm (P14) Deutscher Amateur Radio Club",
+      "country": "Germany",
+      "website": "https://p14.darc.de",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.darc.de/der-club/distrikte/p/ortsverbaende/14/",
+      "note": ""
+    },
+    {
+      "name": "USKA Sektion FACB (HB9BSL)",
+      "country": "Switzerland",
+      "website": "https://facb.ch",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://facb.ch",
+      "note": ""
+    },
+    {
+      "name": "Varbergs Sändareammatörer",
+      "country": "Sweden",
+      "website": "https://sk6dk.wordpress.com",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://sk6dk.wordpress.com",
+      "note": ""
+    },
+    {
+      "name": "VERON Afdeling Meppel (A32)",
+      "country": "Netherlands",
+      "website": "https://a32.veron.nl/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://a32.veron.nl/",
+      "note": ""
+    },
+    {
+      "name": "West Island Amateur Radio Club",
+      "country": "Canada",
+      "website": "https://wiarc.ca/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://wiarc.ca/",
+      "note": ""
+    },
+    {
+      "name": "Weston-super-Mare Radio Society",
+      "country": "United Kingdom",
+      "website": "https://www.g4wsm.club/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://www.g4wsm.club/",
+      "note": ""
+    },
+    {
+      "name": "Winona Amateur Radio Club",
+      "country": "United States",
+      "website": "https://w0ne.org",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "https://w0ne.org",
+      "note": ""
+    },
+    {
+      "name": "Yeovil Amateur Radio Club",
+      "country": "United Kingdom",
+      "website": "http://yeovil-arc.com/",
+      "status": "Live",
+      "http_status": 200,
+      "final_url": "http://yeovil-arc.com/",
+      "note": ""
+    }
+  ]
+}
