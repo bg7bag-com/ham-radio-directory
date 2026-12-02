@@ -999,5 +999,27 @@
     "language": "Swedish",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "M17 Project",
+    "category": "digital",
+    "country": "International",
+    "region": null,
+    "website": "https://m17project.org/",
+    "contact_page": "https://m17project.org/contact/",
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "Norsk Radio Relæ Liga (NRRL)",
+    "category": "association",
+    "country": "Norway",
+    "region": null,
+    "website": "https://www.nrrl.no/",
+    "contact_page": null,
+    "language": "Norwegian",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
