@@ -1043,5 +1043,16 @@
     "language": "English",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "VERON Afdeling Amsterdam (A04)",
+    "category": "club",
+    "country": "Netherlands",
+    "region": "Amsterdam",
+    "website": "https://a04.veron.nl/",
+    "contact_page": null,
+    "language": "Dutch",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
