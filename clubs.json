@@ -1028,7 +1028,7 @@
     "country": "International",
     "region": null,
     "website": "https://openrtx.org/",
-    "contact_page": "https://openrtx.org/",
+    "contact_page": null,
     "language": "English",
     "verified": "2026-12",
     "source": "email"
@@ -1039,7 +1039,7 @@
     "country": "International",
     "region": null,
     "website": "https://tgif.network/",
-    "contact_page": "https://tgif.network/",
+    "contact_page": null,
     "language": "English",
     "verified": "2026-12",
     "source": "email"
