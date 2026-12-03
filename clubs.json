@@ -1021,5 +1021,27 @@
     "language": "Norwegian",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "OpenRTX",
+    "category": "digital",
+    "country": "International",
+    "region": null,
+    "website": "https://openrtx.org/",
+    "contact_page": "https://openrtx.org/",
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "TGIF Network",
+    "category": "digital",
+    "country": "International",
+    "region": null,
+    "website": "https://tgif.network/",
+    "contact_page": "https://tgif.network/",
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
