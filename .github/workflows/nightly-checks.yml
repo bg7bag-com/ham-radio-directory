@@ -4,7 +4,8 @@
 #   1. clubs.json is valid JSON, every entry has name, country and
 #      website, and no two entries share the same website URL.
 #   2. Every club website answers a GET (browser User-Agent, one retry);
-#      alive = HTTP 200/301/302. Dead links fail the run and are listed.
+#      alive = HTTP 200/301/302/403. A 403 usually means the site blocks
+#      bots, not that it is dead. Dead links fail the run and are listed.
 #   3. https://bg7bag.com/wp-sitemap.xml returns HTTP 200 and parses as XML.
 #
 # Schedule: 01:30 CST (Asia/Shanghai, UTC+8) = 17:30 UTC.
@@ -91,7 +92,7 @@ jobs:
                             'Chrome/120.0.0.0 Safari/537.36'
           }
           TIMEOUT = 20
-          ALIVE = (200, 301, 302)
+          ALIVE = (200, 301, 302, 403)  # 403 = bot-blocking, alive for visitors
 
           with open('clubs.json', encoding='utf-8') as f:
               clubs = json.load(f)
