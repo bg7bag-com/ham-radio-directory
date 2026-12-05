@@ -1,5 +1,7 @@
 # Ham Radio Directory
 
+[![Nightly checks](https://github.com/bg7bag-com/ham-radio-directory/actions/workflows/nightly-checks.yml/badge.svg)](https://github.com/bg7bag-com/ham-radio-directory/actions/workflows/nightly-checks.yml)
+
 This is an open project on GitHub, run by BG7BAG. An open directory of amateur radio clubs, associations, rescue and emergency communications organisations, personal sites, ham media, and manufacturers, maintained openly so it does not go stale the way earlier lists did.
 
 ## Why this directory exists
