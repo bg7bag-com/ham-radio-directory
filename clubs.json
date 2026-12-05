@@ -24,7 +24,7 @@
   {
     "name": "Off Grid Ham",
     "category": "personal",
-    "country": null,
+    "country": "Finland",
     "region": null,
     "website": "https://offgridham.com/",
     "contact_page": null,
@@ -57,7 +57,7 @@
   {
     "name": "RTL-SDR Blog",
     "category": "media",
-    "country": null,
+    "country": "New Zealand",
     "region": null,
     "website": "https://www.rtl-sdr.com/",
     "contact_page": null,
@@ -68,7 +68,7 @@
   {
     "name": "Airspy",
     "category": "manufacturer",
-    "country": null,
+    "country": "France",
     "region": null,
     "website": "https://airspy.com/",
     "contact_page": null,
@@ -79,7 +79,7 @@
   {
     "name": "Bioenno Power",
     "category": "manufacturer",
-    "country": null,
+    "country": "United States",
     "region": null,
     "website": "https://www.bioennopower.com/",
     "contact_page": null,
