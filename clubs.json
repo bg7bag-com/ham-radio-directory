@@ -1054,5 +1054,27 @@
     "language": "Dutch",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "VFDB Bezirksverband Sachsen-Anhalt",
+    "category": "club",
+    "country": "Germany",
+    "region": null,
+    "website": "https://www.vfdb.org/aktuell/organisation/bezirks-ortsverbaende/",
+    "contact_page": null,
+    "language": "German",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "VFDB Ortsverband Magdeburg (Z85)",
+    "category": "club",
+    "country": "Germany",
+    "region": null,
+    "website": "https://z85.vfdb.org/",
+    "contact_page": null,
+    "language": "German",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
