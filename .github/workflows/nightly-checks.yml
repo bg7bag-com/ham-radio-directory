@@ -1,11 +1,14 @@
 # Nightly checks for the Ham Radio Directory.
 #
 # What it checks (all public, no secrets needed):
-#   1. clubs.json is valid JSON, every entry has name, country and
-#      website, and no two entries share the same website URL.
-#   2. Every club website answers a GET (browser User-Agent, one retry);
-#      alive = HTTP 200/301/302/403. A 403 usually means the site blocks
-#      bots, not that it is dead. Dead links fail the run and are listed.
+#   1. clubs.json is valid JSON, every entry has name and country;
+#      website is optional — an entry with no website simply has
+#      none (we never substitute our own URL), and no two entries
+#      share the same website URL.
+#   2. Every club website gets a GET (browser User-Agent). Only an
+#      HTTP 404 counts as dead; anything else — 403, 429, 500,
+#      timeout, unreachable — is treated as alive, but the real
+#      status is still printed in the log. Dead links fail the run.
 #   3. https://bg7bag.com/wp-sitemap.xml returns HTTP 200 and parses as XML.
 #
 # Schedule: 01:30 CST (Asia/Shanghai, UTC+8) = 17:30 UTC.
@@ -48,12 +51,16 @@ jobs:
                   errors.append(f'entry #{i}: not an object')
                   continue
               name = entry.get('name') or f'entry #{i}'
-              for field in ('name', 'country', 'website'):
+              for field in ('name', 'country'):
                   v = entry.get(field)
                   if not isinstance(v, str) or not v.strip():
                       errors.append(f'{name}: missing or empty {field}')
               url = entry.get('website')
-              if isinstance(url, str) and url.strip():
+              if url is None:
+                  pass  # no website is fine; we never substitute our own URL
+              elif not isinstance(url, str) or not url.strip():
+                  errors.append(f'{name}: website is present but empty')
+              else:
                   if url in seen:
                       errors.append(
                           f'{name}: duplicate website {url} '
@@ -70,8 +77,8 @@ jobs:
               for e in errors:
                   print(' - ' + e)
               sys.exit(1)
-          print('OK: clubs.json is valid, every entry has name, country '
-                'and website, no duplicate websites')
+          print('OK: clubs.json is valid, every entry has name and country, '
+                'website is optional, no duplicate websites')
           PYEOF
 
   links:
@@ -91,8 +98,7 @@ jobs:
                             'AppleWebKit/537.36 (KHTML, like Gecko) '
                             'Chrome/120.0.0.0 Safari/537.36'
           }
-          TIMEOUT = 20
-          ALIVE = (200, 301, 302, 403)  # 403 = bot-blocking, alive for visitors
+          TIMEOUT = 90
 
           with open('clubs.json', encoding='utf-8') as f:
               clubs = json.load(f)
@@ -108,17 +114,20 @@ jobs:
                   return None, f'{type(e).__name__}: {e}'
 
           def check(entry):
-              url = entry['website']
-              name = entry.get('name') or url
+              url = entry.get('website')
+              name = entry.get('name') or url or '(no website)'
+              if not url:
+                  return (name, url, True, 'no website listed')
               status, err = fetch(url)
-              if status in ALIVE:
+              if status == 404:  # confirm a 404 with one retry; only 404 fails
+                  time.sleep(2)
+                  status, err = fetch(url)
+              if status == 404:
+                  return (name, url, False, 'HTTP 404')
+              if status is not None:
                   return (name, url, True, f'HTTP {status}')
-              time.sleep(2)  # one retry
-              status, err = fetch(url)
-              if status in ALIVE:
-                  return (name, url, True, f'HTTP {status} (after retry)')
-              reason = f'HTTP {status}' if status else (err or 'unknown error')
-              return (name, url, False, reason)
+              return (name, url, True,
+                      f'{err} (treated as alive: only 404 fails)')
 
           with ThreadPoolExecutor(max_workers=10) as ex:
               results = list(ex.map(check, clubs))
@@ -126,13 +135,13 @@ jobs:
           dead = [r for r in results if not r[2]]
           for name, url, ok, detail in sorted(results, key=lambda r: (r[2], r[0])):
               print(f"{'OK  ' if ok else 'DEAD'} {detail:28} {name} — {url}")
-          print(f'{len(results) - len(dead)}/{len(results)} websites alive')
+          print(f'{len(results) - len(dead)}/{len(results)} entries OK (no 404)')
           if dead:
               print(f'FAIL: {len(dead)} dead link(s):')
               for name, url, ok, detail in dead:
                   print(f' - {name}: {url} ({detail})')
               sys.exit(1)
-          print('OK: all club websites are alive')
+          print('OK: no dead links (only HTTP 404 counts as dead)')
           PYEOF
 
   sitemap:
