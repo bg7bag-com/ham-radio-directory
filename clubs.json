@@ -1076,5 +1076,27 @@
     "language": "German",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "Salem Amateur Radio Club",
+    "category": "club",
+    "country": "United States",
+    "region": null,
+    "website": "https://w7saa.net",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "VFDB Ortsverband Ansbach (Z61)",
+    "category": "club",
+    "country": "Germany",
+    "region": null,
+    "website": "https://z61.vfdb.org/",
+    "contact_page": null,
+    "language": "German",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
