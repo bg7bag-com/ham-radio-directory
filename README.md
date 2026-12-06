@@ -22,7 +22,7 @@ Email is the fastest way, and no GitHub account is needed. Just send the club or
 
 You can also suggest a club with [this short form](https://docs.google.com/forms/d/e/1FAIpQLSfL4oMVycg5MSAW-CTKWEuv91BNxy99uddMYjEhoDFpYFMSuA/viewform) — it asks for the name, the official website, and a contact email so we can verify the suggestion with you. That email is never published.
 
-You can also open an issue or a pull request on GitHub with the same information.
+You can also open an issue on GitHub with the same information.
 
 A suggestion does not list the entry automatically: every suggestion is checked by hand first.
 
@@ -32,7 +32,7 @@ Any club, site, or outlet can ask to be corrected or removed at any time, by ema
 
 - Official websites only. No email addresses, no personal contact details.
 - Every entry is added only with the club or site's permission, and only after we have checked it by hand. We do not copy entries from other lists, and we do not add entries by scraping.
-- Permission usually comes as a reply to our email, but email is not the only way: it can also come through a submission, the site's own contact form, or a GitHub issue or pull request. In every case, no permission means no listing.
+- Permission usually comes as a reply to our email, but email is not the only way: it can also come through a submission, the site's own contact form, or a GitHub issue. In every case, no permission means no listing.
 - Every entry is verified before it is listed, and the verified month is shown. A site that does not reply to a verification request is not listed.
 - This directory is a listing, not an endorsement.
 
