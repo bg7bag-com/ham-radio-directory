@@ -1098,5 +1098,16 @@
     "language": "German",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "Unió de Radioaficionats de Barcelona i Baix Llobregat (URBBLL)",
+    "category": "club",
+    "country": "Spain",
+    "region": null,
+    "website": "https://urbbll.org",
+    "contact_page": null,
+    "language": "Catalan",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
