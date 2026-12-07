@@ -1109,5 +1109,16 @@
     "language": "Catalan",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "Nelson Amateur Radio Club",
+    "category": "club",
+    "country": "New Zealand",
+    "region": "Nelson",
+    "website": "https://zl2arg.org.nz",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
