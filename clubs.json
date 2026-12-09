@@ -1120,5 +1120,60 @@
     "language": "English",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "Surrey Amateur Radio Communications Society",
+    "category": "club",
+    "country": "Canada",
+    "region": "British Columbia",
+    "website": "https://ve7sar.net",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "Lake Cumberland Amateur Radio Association",
+    "category": "club",
+    "country": "United States",
+    "region": "Kentucky",
+    "website": "https://www.lcara.net/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "Zero Retries Newsletter",
+    "category": "media",
+    "country": "United States",
+    "region": null,
+    "website": "https://www.zeroretries.org",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "Amateur Radio Society of India",
+    "category": "association",
+    "country": "India",
+    "region": null,
+    "website": "https://www.arsi.info",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
+  },
+  {
+    "name": "Richmond Amateur Radio Club",
+    "category": "club",
+    "country": "United States",
+    "region": "Virginia",
+    "website": "https://rarclub.net/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
