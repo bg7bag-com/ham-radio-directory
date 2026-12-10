@@ -1175,5 +1175,16 @@
     "language": "English",
     "verified": "2026-12",
     "source": "email"
+  },
+  {
+    "name": "Skellefteå Radioamatörer",
+    "category": "club",
+    "country": "Sweden",
+    "region": "Västerbotten",
+    "website": "http://sk2au.org",
+    "contact_page": null,
+    "language": "Swedish",
+    "verified": "2026-12",
+    "source": "email"
   }
 ]
