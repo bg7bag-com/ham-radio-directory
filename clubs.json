@@ -74,7 +74,9 @@
     "contact_page": null,
     "language": "English",
     "verified": "2026-11",
-    "source": "email"
+    "source": "email",
+    "repo": "https://github.com/airspy",
+    "licence": "BSD-3-Clause drivers, GPL-2.0 firmware"
   },
   {
     "name": "Bioenno Power",
@@ -338,7 +340,10 @@
     "contact_page": null,
     "language": "German, English",
     "verified": "2026-11",
-    "source": "email"
+    "source": "email",
+    "repo": "https://github.com/amsat-dl",
+    "licence": "GPL-3.0",
+    "hardware": "QO-100 modem and converters"
   },
   {
     "name": "South Derbyshire & Ashby Woulds Amateur Radio Group",
@@ -558,7 +563,9 @@
     "contact_page": null,
     "language": "English",
     "verified": "2026-11",
-    "source": "email"
+    "source": "email",
+    "repo": "https://github.com/HacDC",
+    "licence": "mixed (per repository)"
   },
   {
     "name": "Cowichan Valley Amateur Radio Society",
@@ -1009,7 +1016,10 @@
     "contact_page": "https://m17project.org/contact/",
     "language": "English",
     "verified": "2026-12",
-    "source": "email"
+    "source": "email",
+    "repo": "https://github.com/M17-Project",
+    "licence": "GPL-2.0",
+    "hardware": "LinHT open hardware design"
   },
   {
     "name": "Norsk Radio Relæ Liga (NRRL)",
@@ -1031,7 +1041,9 @@
     "contact_page": null,
     "language": "English",
     "verified": "2026-12",
-    "source": "email"
+    "source": "email",
+    "repo": "https://github.com/OpenRTX",
+    "licence": "GPL-3.0"
   },
   {
     "name": "TGIF Network",
@@ -1042,7 +1054,8 @@
     "contact_page": null,
     "language": "English",
     "verified": "2026-12",
-    "source": "email"
+    "source": "email",
+    "repo": "https://github.com/TGIF-Network"
   },
   {
     "name": "VERON Afdeling Amsterdam (A04)",
