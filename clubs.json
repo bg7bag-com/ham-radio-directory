@@ -1224,5 +1224,16 @@
   "repo": "https://github.com/funcube-dev",
   "licence": "GPL (FUNcube decoder)",
   "dataset": "https://warehouse.funcube.org.uk/"
+ },
+ {
+  "name": "Milford Amateur Radio Club",
+  "category": "club",
+  "country": "United States",
+  "region": "Ohio",
+  "website": "https://milfordhamradio.org/",
+  "contact_page": null,
+  "language": "English",
+  "verified": "2026-12",
+  "source": "email"
  }
 ]
