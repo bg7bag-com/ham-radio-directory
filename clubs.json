@@ -1235,13 +1235,35 @@
   "language": "English",
   "verified": "2026-12",
   "source": "email"
- } ,
+ },
  {
   "name": "The Communicator",
   "category": "media",
   "country": "Canada",
   "region": "British Columbia",
   "website": "https://ve7sar.blogspot.com",
+  "contact_page": null,
+  "language": "English",
+  "verified": "2026-12",
+  "source": "form"
+ },
+ {
+  "name": "VERON A08/Centrum",
+  "category": "club",
+  "country": "Netherlands",
+  "region": "Utrecht",
+  "website": "https://www.pi4utr.nl",
+  "contact_page": null,
+  "language": "Dutch",
+  "verified": "2026-12",
+  "source": "form"
+ },
+ {
+  "name": "SETU Radio Society",
+  "category": "club",
+  "country": "Ireland",
+  "region": "Carlow",
+  "website": "https://carlow.sportsclubsandsocieties.setu.ie/society/radio",
   "contact_page": null,
   "language": "English",
   "verified": "2026-12",
