@@ -1235,5 +1235,16 @@
   "language": "English",
   "verified": "2026-12",
   "source": "email"
+ } ,
+ {
+  "name": "The Communicator",
+  "category": "media",
+  "country": "Canada",
+  "region": "British Columbia",
+  "website": "https://ve7sar.blogspot.com",
+  "contact_page": null,
+  "language": "English",
+  "verified": "2026-12",
+  "source": "form"
  }
 ]
