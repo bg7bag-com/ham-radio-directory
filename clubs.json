@@ -1210,5 +1210,19 @@
   "language": "English",
   "verified": "2026-12",
   "source": "form+email"
+ },
+ {
+  "name": "AMSAT-UK",
+  "category": "association",
+  "country": "United Kingdom",
+  "region": null,
+  "website": "https://amsat-uk.org/",
+  "contact_page": "https://amsat-uk.org/about/contact-us/",
+  "language": "English",
+  "verified": "2026-12",
+  "source": "form+email",
+  "repo": "https://github.com/funcube-dev",
+  "licence": "GPL (FUNcube decoder)",
+  "dataset": "https://warehouse.funcube.org.uk/"
  }
 ]
