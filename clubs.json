@@ -1268,5 +1268,16 @@
   "language": "English",
   "verified": "2026-12",
   "source": "form"
+ },
+ {
+  "name": "Kerry Amateur Radio Group",
+  "category": "club",
+  "country": "Ireland",
+  "region": "Kerry",
+  "website": "https://www.kerryamateurradiogroup.com/",
+  "contact_page": null,
+  "language": "English",
+  "verified": "2026-12",
+  "source": "email"
  }
 ]
