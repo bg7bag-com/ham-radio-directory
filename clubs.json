@@ -1279,5 +1279,16 @@
   "language": "English",
   "verified": "2026-12",
   "source": "email"
+ },
+ {
+  "name": "ROAR International",
+  "category": "association",
+  "country": "International",
+  "region": "Various",
+  "website": "https://www.roarintl.org/",
+  "contact_page": "https://www.roarintl.org/contact",
+  "language": "English",
+  "verified": "2026-12",
+  "source": "form+email"
  }
 ]
