@@ -1290,5 +1290,16 @@
   "language": "English",
   "verified": "2026-12",
   "source": "form+email"
+ },
+ {
+  "name": "Central Wyoming Amateur Radio Club",
+  "category": "club",
+  "country": "United States",
+  "region": "Wyoming",
+  "website": "https://cwarc.club",
+  "contact_page": null,
+  "language": "English",
+  "verified": "2026-12",
+  "source": "form+email"
  }
 ]
