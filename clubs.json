@@ -1301,5 +1301,16 @@
   "language": "English",
   "verified": "2026-12",
   "source": "form+email"
+ },
+ {
+  "name": "VFDB Ortsverband München (Z13)",
+  "category": "club",
+  "country": "Germany",
+  "region": "Munich",
+  "website": "https://www.vfdb.org/aktuell/z13/",
+  "contact_page": null,
+  "language": "German",
+  "verified": "2026-12",
+  "source": "email"
  }
 ]
