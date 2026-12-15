@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-12-02",
+    "origin_country": "US",
+    "listed": 90,
+    "checked": 88,
+    "live": 85,
+    "unreachable": 3,
+    "no_website": 2,
+    "report": "link-checks/2026-12-02.json"
+  },
+  {
+    "date": "2026-12-15",
+    "origin_country": "US",
+    "listed": 117,
+    "checked": 115,
+    "live": 115,
+    "unreachable": 0,
+    "dead": 0,
+    "no_website": 2,
+    "repo_checked": 7,
+    "repo_live": 7,
+    "repo_dead": 0,
+    "report": "link-checks/2026-12-15.json"
+  }
+]
