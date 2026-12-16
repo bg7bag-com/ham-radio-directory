@@ -788,17 +788,6 @@
   "source": "email"
  },
  {
-  "name": "Klub Krótkofalowców SP7KZK",
-  "category": "club",
-  "country": "Poland",
-  "region": "Łódź Voivodeship",
-  "website": "https://sp7kzk.pzk.pl",
-  "contact_page": null,
-  "language": "English",
-  "verified": "2026-11",
-  "source": "email"
- },
- {
   "name": "SK3EX Mountain Radio Explorers",
   "category": "club",
   "country": "Sweden",
@@ -1310,6 +1299,17 @@
   "website": "https://www.vfdb.org/aktuell/z13/",
   "contact_page": null,
   "language": "German",
+  "verified": "2026-12",
+  "source": "email"
+ },
+ {
+  "name": "Klub Krótkofalowców SP7KZK",
+  "category": "club",
+  "country": "Poland",
+  "region": "Łódź Voivodeship",
+  "website": "https://sp7kzk.pzk.pl",
+  "contact_page": null,
+  "language": "English",
   "verified": "2026-12",
   "source": "email"
  }
