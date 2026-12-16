@@ -10,6 +10,7 @@
 #      timeout, unreachable — is treated as alive, but the real
 #      status is still printed in the log. Dead links fail the run.
 #   3. https://bg7bag.com/wp-sitemap.xml returns HTTP 200 and parses as XML.
+#      A failed sitemap check is retried up to 3 times.
 #
 # Schedule: 01:30 CST (Asia/Shanghai, UTC+8) = 17:30 UTC.
 # Also runs on push when clubs.json or this workflow changes, and by hand
@@ -31,7 +32,7 @@ jobs:
     name: Validate clubs.json
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Validate clubs.json
         run: |
           python3 - <<'PYEOF'
@@ -86,7 +87,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Check every club website
         run: |
           python3 - <<'PYEOF'
@@ -150,7 +151,10 @@ jobs:
     steps:
       - name: Check sitemap
         run: |
-          python3 - <<'PYEOF'
+          # First attempt plus up to 3 retries.
+          for attempt in 1 2 3 4; do
+            echo "Sitemap check attempt $attempt/4"
+            if python3 - <<'PYEOF'
           import sys, urllib.request, urllib.error
           import xml.etree.ElementTree as ET
 
@@ -184,3 +188,13 @@ jobs:
           print(f'OK: sitemap returned HTTP 200 and parseable XML '
                 f'(root <{root.tag}>, {len(entries)} entries)')
           PYEOF
+            then
+              exit 0
+            fi
+            if [ "$attempt" -lt 4 ]; then
+              echo "Retrying in 10 seconds..."
+              sleep 10
+            fi
+          done
+          echo "FAIL: sitemap check failed after 3 retries."
+          exit 1
