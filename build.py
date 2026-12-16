@@ -135,3 +135,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# Pages deploy re-triggered 2026-12-17 after a transient artifact-metadata failure.
