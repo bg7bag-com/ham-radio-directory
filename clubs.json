@@ -1323,5 +1323,27 @@
   "language": "English",
   "verified": "2026-12",
   "source": "form"
+ },
+ {
+  "name": "VU22DX",
+  "category": "personal",
+  "country": "India",
+  "region": "Goa",
+  "website": "https://vu22dx.com",
+  "contact_page": null,
+  "language": "English",
+  "verified": "2026-12",
+  "source": "email"
+ },
+ {
+  "name": "Southern Alberta Amateur Radio Club",
+  "category": "club",
+  "country": "Canada",
+  "region": "Alberta",
+  "website": "https://www.saarc.ca/",
+  "contact_page": null,
+  "language": "English",
+  "verified": "2026-12",
+  "source": "email"
  }
 ]
