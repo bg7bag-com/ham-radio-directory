@@ -1345,5 +1345,16 @@
   "language": "English",
   "verified": "2026-12",
   "source": "email"
+ },
+ {
+  "name": "7-CALL Amateur Radio Club",
+  "category": "club",
+  "country": "Japan",
+  "region": null,
+  "website": "https://7-call.com/en",
+  "contact_page": null,
+  "language": "Japanese",
+  "verified": "2026-12",
+  "source": "form"
  }
 ]
