@@ -44,6 +44,7 @@ def main():
     with open(os.path.join(ROOT, "clubs.json"), encoding="utf-8") as f:
         clubs = json.load(f)
 
+    clubs = [e for e in clubs if e.get("status") != "removed"]
     grouped = OrderedDict((key, []) for key, _ in CATEGORY_ORDER)
     for entry in clubs:
         grouped.setdefault(entry.get("category", "club"), []).append(entry)
@@ -95,8 +96,10 @@ def main():
         parts.append(f"<h2>{esc(label)} ({len(entries)})</h2>")
         parts.append("<ul>")
         for e in entries:
-            name = esc(e.get("name", ""))
-            website = esc(e.get("website", ""))
+            entry_id = e.get("id")
+            prefix = f"#{int(entry_id):04d} " if isinstance(entry_id, int) else ""
+            name = esc(prefix + e.get("name", ""))
+            website = esc(e.get("website") or "")
             country = esc(e.get("country", ""))
             region = esc(e.get("region") or "")
             verified = fmt_verified(e.get("verified"))
@@ -111,7 +114,8 @@ def main():
                 meta += f" · Verified {esc(verified)}"
             contact_link = (f' · <a href="{contact}">Contact</a>'
                             if contact else "")
-            parts.append(f'<li><a href="{website}">{name}</a>'
+            title = f'<a href="{website}">{name}</a>' if website else name
+            parts.append(f'<li>{title}'
                          f'<br><span class="meta">{meta}{contact_link}</span></li>')
         parts.append("</ul>")
 

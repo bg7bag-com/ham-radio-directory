@@ -12,7 +12,7 @@ The same data is published as a searchable directory on bg7bag.com: https://bg7b
 
 Official homepages only. This directory does **not** publish email addresses.
 
-Each entry has: name, category (club, personal, media, manufacturer, association, or rescue and emergency communications), country, official website, language, and the month it was last verified.
+Each entry has: a permanent entry number (`id`, displayed as #0001), name, category (club, personal, media, manufacturer, association, or rescue and emergency communications), country, official website, language, and the month it was last verified.
 
 ## How to add, correct, or remove an entry
 
@@ -38,7 +38,8 @@ Any club, site, or outlet can ask to be corrected or removed at any time, by ema
 ## Data
 
 - `clubs.json` — the directory data, one object per entry.
-- Fields: `name`, `category`, `country`, `region`, `website`, `contact_page`, `language`, `verified` (YYYY-MM).
+- Fields: `id`, `name`, `category`, `country`, `region`, `website`, `contact_page`, `language`, `verified` (YYYY-MM), `source`, `listed` (YYYY-MM-DD or null).
+- `id` is a permanent integer assigned in true listing order and displayed as #0001. A new listing takes max(`id`)+1 over all rows. Ids never change and are never reused: a removed entry stays in the file with `"status": "removed"`, keeping its number, and is not shown in the directory.
 
 ## License
 

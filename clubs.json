@@ -1,5 +1,6 @@
 [
   {
+    "id": 1,
     "name": "Oldham Amateur Radio Club",
     "category": "club",
     "country": "United Kingdom",
@@ -12,6 +13,7 @@
     "listed": null
   },
   {
+    "id": 2,
     "name": "Singapore Amateur Radio Transmitting Society (SARTS)",
     "category": "club",
     "country": "Singapore",
@@ -24,6 +26,7 @@
     "listed": null
   },
   {
+    "id": 3,
     "name": "Off Grid Ham",
     "category": "personal",
     "country": "United States",
@@ -36,6 +39,7 @@
     "listed": null
   },
   {
+    "id": 4,
     "name": "ICQ Podcast",
     "category": "media",
     "country": "Ireland",
@@ -48,6 +52,7 @@
     "listed": null
   },
   {
+    "id": 5,
     "name": "Amateur Radio Daily",
     "category": "media",
     "country": "United States",
@@ -60,6 +65,7 @@
     "listed": null
   },
   {
+    "id": 6,
     "name": "RTL-SDR Blog",
     "category": "media",
     "country": "New Zealand",
@@ -72,6 +78,7 @@
     "listed": null
   },
   {
+    "id": 7,
     "name": "Airspy",
     "category": "manufacturer",
     "country": "France",
@@ -86,6 +93,7 @@
     "listed": null
   },
   {
+    "id": 8,
     "name": "Bioenno Power",
     "category": "manufacturer",
     "country": "United States",
@@ -98,6 +106,7 @@
     "listed": null
   },
   {
+    "id": 9,
     "name": "Icelandic Radio Amateurs (ÍRA)",
     "category": "association",
     "country": "Iceland",
@@ -110,6 +119,7 @@
     "listed": null
   },
   {
+    "id": 10,
     "name": "Radio Amateur Society of Australia (RASA)",
     "category": "association",
     "country": "Australia",
@@ -122,6 +132,7 @@
     "listed": null
   },
   {
+    "id": 11,
     "name": "This Is Amateur Radio",
     "category": "association",
     "country": "Australia",
@@ -134,6 +145,7 @@
     "listed": null
   },
   {
+    "id": 12,
     "name": "QRM Guru",
     "category": "association",
     "country": "Australia",
@@ -146,6 +158,7 @@
     "listed": null
   },
   {
+    "id": 13,
     "name": "Central Highlands Amateur Radio Club Inc.",
     "category": "club",
     "country": "Australia",
@@ -158,6 +171,7 @@
     "listed": null
   },
   {
+    "id": 14,
     "name": "Amateur Radio NSW",
     "category": "association",
     "country": "Australia",
@@ -170,6 +184,7 @@
     "listed": null
   },
   {
+    "id": 15,
     "name": "Hamilton Amateur Radio Club",
     "category": "club",
     "country": "Canada",
@@ -182,6 +197,7 @@
     "listed": null
   },
   {
+    "id": 16,
     "name": "Davenport Radio Amateur Club",
     "category": "club",
     "country": "United States",
@@ -194,6 +210,7 @@
     "listed": null
   },
   {
+    "id": 17,
     "name": "West Island Amateur Radio Club",
     "category": "club",
     "country": "Canada",
@@ -206,6 +223,7 @@
     "listed": null
   },
   {
+    "id": 18,
     "name": "Radio ZL1NZ",
     "category": "personal",
     "country": "New Zealand",
@@ -218,6 +236,7 @@
     "listed": null
   },
   {
+    "id": 19,
     "name": "Nanaimo Amateur Radio Association",
     "category": "club",
     "country": "Canada",
@@ -230,6 +249,7 @@
     "listed": null
   },
   {
+    "id": 20,
     "name": "Furness Amateur Radio Society",
     "category": "club",
     "country": "United Kingdom",
@@ -242,6 +262,7 @@
     "listed": null
   },
   {
+    "id": 21,
     "name": "Hampden County Radio Association",
     "category": "club",
     "country": "United States",
@@ -254,6 +275,7 @@
     "listed": null
   },
   {
+    "id": 22,
     "name": "Montachusett Amateur Radio Association",
     "category": "club",
     "country": "United States",
@@ -266,6 +288,7 @@
     "listed": null
   },
   {
+    "id": 23,
     "name": "Yeovil Amateur Radio Club",
     "category": "club",
     "country": "United Kingdom",
@@ -278,6 +301,7 @@
     "listed": null
   },
   {
+    "id": 24,
     "name": "The Providence Radio Association",
     "category": "club",
     "country": "United States",
@@ -290,6 +314,7 @@
     "listed": null
   },
   {
+    "id": 25,
     "name": "North Jersey DX Association",
     "category": "club",
     "country": "United States",
@@ -302,6 +327,7 @@
     "listed": null
   },
   {
+    "id": 26,
     "name": "South Plainfield Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -314,6 +340,7 @@
     "listed": null
   },
   {
+    "id": 27,
     "name": "PART of Westford",
     "category": "club",
     "country": "United States",
@@ -326,6 +353,7 @@
     "listed": null
   },
   {
+    "id": 28,
     "name": "New Jersey Knights of Columbus Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -338,6 +366,7 @@
     "listed": null
   },
   {
+    "id": 29,
     "name": "OMIK Amateur Radio Association Inc",
     "category": "association",
     "country": "United States",
@@ -350,6 +379,7 @@
     "listed": null
   },
   {
+    "id": 30,
     "name": "DXer.ca",
     "category": "media",
     "country": "Canada",
@@ -362,6 +392,7 @@
     "listed": null
   },
   {
+    "id": 31,
     "name": "AMSAT Deutschland (AMSAT-DL)",
     "category": "association",
     "country": "Germany",
@@ -377,6 +408,7 @@
     "listed": null
   },
   {
+    "id": 32,
     "name": "South Derbyshire & Ashby Woulds Amateur Radio Group",
     "category": "club",
     "country": "United Kingdom",
@@ -389,6 +421,7 @@
     "listed": null
   },
   {
+    "id": 33,
     "name": "Central New Hampshire Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -401,6 +434,7 @@
     "listed": null
   },
   {
+    "id": 34,
     "name": "Eastern and Mountain District Radio Club Inc",
     "category": "club",
     "country": "Australia",
@@ -413,6 +447,7 @@
     "listed": null
   },
   {
+    "id": 35,
     "name": "East Kent Radio Society",
     "category": "club",
     "country": "United Kingdom",
@@ -425,6 +460,7 @@
     "listed": null
   },
   {
+    "id": 36,
     "name": "Rede dos Emissores Portugueses",
     "category": "association",
     "country": "Portugal",
@@ -437,6 +473,7 @@
     "listed": null
   },
   {
+    "id": 37,
     "name": "Amateur Radio Victoria",
     "category": "association",
     "country": "Australia",
@@ -449,6 +486,7 @@
     "listed": null
   },
   {
+    "id": 38,
     "name": "Deutscher Amateur-Radio-Club e.V.",
     "category": "association",
     "country": "Germany",
@@ -461,6 +499,7 @@
     "listed": null
   },
   {
+    "id": 39,
     "name": "Auckland VHF Group Inc",
     "category": "club",
     "country": "New Zealand",
@@ -473,6 +512,7 @@
     "listed": null
   },
   {
+    "id": 40,
     "name": "New Zealand and Australian Amateur Radio Magazine",
     "category": "media",
     "country": "New Zealand",
@@ -485,6 +525,7 @@
     "listed": null
   },
   {
+    "id": 41,
     "name": "East Kootenay Amateur Radio Club",
     "category": "club",
     "country": "Canada",
@@ -497,6 +538,7 @@
     "listed": null
   },
   {
+    "id": 42,
     "name": "Burlington County Radio Club",
     "category": "club",
     "country": "United States",
@@ -509,6 +551,7 @@
     "listed": "2026-11-15"
   },
   {
+    "id": 43,
     "name": "Aberkenfig & District Amateur Radio Club",
     "category": "club",
     "country": "United Kingdom",
@@ -521,6 +564,7 @@
     "listed": "2026-11-15"
   },
   {
+    "id": 44,
     "name": "Lowestoft District & Pye Amateur Radio Club",
     "category": "club",
     "country": "United Kingdom",
@@ -533,6 +577,7 @@
     "listed": "2026-11-15"
   },
   {
+    "id": 45,
     "name": "Ulm (P14) Deutscher Amateur Radio Club",
     "category": "club",
     "country": "Germany",
@@ -545,6 +590,7 @@
     "listed": "2026-11-15"
   },
   {
+    "id": 46,
     "name": "South Bristol Amateur Radio Club",
     "category": "club",
     "country": "United Kingdom",
@@ -557,6 +603,7 @@
     "listed": "2026-11-15"
   },
   {
+    "id": 47,
     "name": "Peterborough Amateur Radio Club",
     "category": "club",
     "country": "Canada",
@@ -569,6 +616,7 @@
     "listed": "2026-11-15"
   },
   {
+    "id": 48,
     "name": "Backnang (P01) Deutscher Amateur Radio Club",
     "category": "club",
     "country": "Germany",
@@ -581,6 +629,7 @@
     "listed": "2026-11-15"
   },
   {
+    "id": 49,
     "name": "Leiston Amateur Radio Club",
     "category": "club",
     "country": "United Kingdom",
@@ -593,6 +642,7 @@
     "listed": "2026-11-15"
   },
   {
+    "id": 50,
     "name": "Halkyn Radio Group",
     "category": "club",
     "country": "United Kingdom",
@@ -605,6 +655,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 51,
     "name": "HacDC Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -619,6 +670,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 52,
     "name": "Cowichan Valley Amateur Radio Society",
     "category": "club",
     "country": "Canada",
@@ -631,6 +683,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 53,
     "name": "OV Taubertal-Mitte, P56, DARC e.V.",
     "category": "club",
     "country": "Germany",
@@ -643,6 +696,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 54,
     "name": "Salt Spring Island Amateur Radio Society",
     "category": "club",
     "country": "Canada",
@@ -655,6 +709,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 55,
     "name": "Longmont Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -667,6 +722,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 56,
     "name": "South Lyon Area Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -679,6 +735,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 57,
     "name": "Kalamazoo Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -691,6 +748,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 58,
     "name": "Eastern Michigan Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -703,6 +761,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 59,
     "name": "Rostock-Mitte (V02) Deutscher Amateur Radio Club",
     "category": "club",
     "country": "Germany",
@@ -715,6 +774,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 60,
     "name": "UBA Section KTK, Kortrijk",
     "category": "club",
     "country": "Belgium",
@@ -727,6 +787,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 61,
     "name": "UBA Section LGE, Liège",
     "category": "club",
     "country": "Belgium",
@@ -739,6 +800,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 62,
     "name": "Capital City Amateur Radio Club (N7RB)",
     "category": "club",
     "country": "United States",
@@ -751,6 +813,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 63,
     "name": "QRPer",
     "category": "personal",
     "country": "United States",
@@ -763,6 +826,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 64,
     "name": "Bury Radio Society",
     "category": "club",
     "country": "United Kingdom",
@@ -775,6 +839,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 65,
     "name": "VERON Afdeling Meppel (A32)",
     "category": "club",
     "country": "Netherlands",
@@ -787,6 +852,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 66,
     "name": "Angel of the North Amateur Radio Club (MX0GGP)",
     "category": "club",
     "country": "United Kingdom",
@@ -799,6 +865,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 67,
     "name": "Weston-super-Mare Radio Society",
     "category": "club",
     "country": "United Kingdom",
@@ -811,6 +878,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 68,
     "name": "Lincoln Short-Wave Club",
     "category": "club",
     "country": "United Kingdom",
@@ -823,6 +891,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 69,
     "name": "Johannesburg Amateur Radio Club",
     "category": "club",
     "country": "South Africa",
@@ -835,18 +904,7 @@
     "listed": "2026-11-16"
   },
   {
-    "name": "Spen Valley Amateur Radio Society",
-    "category": "club",
-    "country": "United Kingdom",
-    "region": "West Yorkshire",
-    "website": null,
-    "contact_page": null,
-    "language": "English",
-    "verified": "2026-11",
-    "source": "email",
-    "listed": "2026-11-16"
-  },
-  {
+    "id": 70,
     "name": "Marlborough Amateur Radio Club",
     "category": "club",
     "country": "New Zealand",
@@ -859,6 +917,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 71,
     "name": "SK3EX Mountain Radio Explorers",
     "category": "club",
     "country": "Sweden",
@@ -871,6 +930,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 72,
     "name": "Chalmers Amateur Radio Club (SK6AB)",
     "category": "club",
     "country": "Sweden",
@@ -883,6 +943,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 73,
     "name": "USKA Sektion FACB (HB9BSL)",
     "category": "club",
     "country": "Switzerland",
@@ -895,6 +956,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 74,
     "name": "Sandton Amateur Radio Club",
     "category": "club",
     "country": "South Africa",
@@ -907,6 +969,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 75,
     "name": "South East Radio Group",
     "category": "club",
     "country": "Australia",
@@ -919,6 +982,7 @@
     "listed": "2026-11-16"
   },
   {
+    "id": 76,
     "name": "Stenungsunds Amatörradioklubb",
     "category": "club",
     "country": "Sweden",
@@ -931,6 +995,7 @@
     "listed": "2026-11-30"
   },
   {
+    "id": 77,
     "name": "Winona Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -943,6 +1008,7 @@
     "listed": "2026-11-30"
   },
   {
+    "id": 78,
     "name": "Cockenzie & Port Seton Amateur Radio Club",
     "category": "club",
     "country": "United Kingdom",
@@ -955,6 +1021,7 @@
     "listed": "2026-11-30"
   },
   {
+    "id": 79,
     "name": "Sidmouth Amateur Radio Society",
     "category": "club",
     "country": "United Kingdom",
@@ -967,6 +1034,7 @@
     "listed": "2026-11-30"
   },
   {
+    "id": 80,
     "name": "Varbergs Sändareammatörer",
     "category": "club",
     "country": "Sweden",
@@ -979,6 +1047,7 @@
     "listed": "2026-11-30"
   },
   {
+    "id": 81,
     "name": "Ostrowski Klub Krótkofalowców",
     "category": "club",
     "country": "Poland",
@@ -991,6 +1060,7 @@
     "listed": "2026-11-30"
   },
   {
+    "id": 82,
     "name": "HB9EI - USKA Sek. Monte Ceneri",
     "category": "club",
     "country": "Switzerland",
@@ -1003,6 +1073,7 @@
     "listed": "2026-11-30"
   },
   {
+    "id": 83,
     "name": "Thames Radio Club Branch 41",
     "category": "club",
     "country": "New Zealand",
@@ -1015,6 +1086,7 @@
     "listed": "2026-11-30"
   },
   {
+    "id": 84,
     "name": "Lake Wettern DX Group",
     "category": "club",
     "country": "Sweden",
@@ -1027,6 +1099,20 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 85,
+    "name": "Spen Valley Amateur Radio Society",
+    "category": "club",
+    "country": "United Kingdom",
+    "region": "West Yorkshire",
+    "website": null,
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-11",
+    "source": "email",
+    "listed": "2026-11-16"
+  },
+  {
+    "id": 86,
     "name": "Cape Breton Amateur Radio Club",
     "category": "club",
     "country": "Canada",
@@ -1039,6 +1125,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 87,
     "name": "ARA - Associação de Radioamadores dos Açores",
     "category": "club",
     "country": "Portugal",
@@ -1051,6 +1138,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 88,
     "name": "Federación de Radioaficionados de Cuba",
     "category": "association",
     "country": "Cuba",
@@ -1063,6 +1151,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 89,
     "name": "Skywide Amateur Radio Club",
     "category": "club",
     "country": "Canada",
@@ -1075,6 +1164,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 90,
     "name": "Karlskrona Radioklubb",
     "category": "club",
     "country": "Sweden",
@@ -1087,6 +1177,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 91,
     "name": "M17 Project",
     "category": "digital",
     "country": "International",
@@ -1102,6 +1193,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 92,
     "name": "Norsk Radio Relæ Liga (NRRL)",
     "category": "association",
     "country": "Norway",
@@ -1114,6 +1206,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 93,
     "name": "OpenRTX",
     "category": "digital",
     "country": "International",
@@ -1128,6 +1221,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 94,
     "name": "TGIF Network",
     "category": "digital",
     "country": "International",
@@ -1141,6 +1235,7 @@
     "listed": "2026-12-01"
   },
   {
+    "id": 95,
     "name": "VERON Afdeling Amsterdam (A04)",
     "category": "club",
     "country": "Netherlands",
@@ -1153,6 +1248,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 96,
     "name": "VFDB Bezirksverband Sachsen-Anhalt",
     "category": "club",
     "country": "Germany",
@@ -1165,6 +1261,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 97,
     "name": "VFDB Ortsverband Magdeburg (Z85)",
     "category": "club",
     "country": "Germany",
@@ -1177,6 +1274,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 98,
     "name": "Salem Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -1189,6 +1287,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 99,
     "name": "VFDB Ortsverband Ansbach (Z61)",
     "category": "club",
     "country": "Germany",
@@ -1201,6 +1300,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 100,
     "name": "Unió de Radioaficionats de Barcelona i Baix Llobregat (URBBLL)",
     "category": "club",
     "country": "Spain",
@@ -1213,6 +1313,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 101,
     "name": "Nelson Amateur Radio Club",
     "category": "club",
     "country": "New Zealand",
@@ -1225,6 +1326,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 102,
     "name": "Surrey Amateur Radio Communications Society",
     "category": "club",
     "country": "Canada",
@@ -1237,6 +1339,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 103,
     "name": "Lake Cumberland Amateur Radio Association",
     "category": "club",
     "country": "United States",
@@ -1249,6 +1352,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 104,
     "name": "Zero Retries Newsletter",
     "category": "media",
     "country": "United States",
@@ -1261,6 +1365,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 105,
     "name": "Amateur Radio Society of India",
     "category": "association",
     "country": "India",
@@ -1273,6 +1378,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 106,
     "name": "Richmond Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -1285,6 +1391,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 107,
     "name": "Skellefteå Radioamatörer",
     "category": "club",
     "country": "Sweden",
@@ -1297,6 +1404,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 108,
     "name": "Campbell River Amateur Radio Society (CRARS)",
     "category": "club",
     "country": "Canada",
@@ -1309,6 +1417,7 @@
     "listed": "2026-12-03"
   },
   {
+    "id": 109,
     "name": "AMSAT-UK",
     "category": "association",
     "country": "United Kingdom",
@@ -1324,6 +1433,7 @@
     "listed": "2026-12-12"
   },
   {
+    "id": 110,
     "name": "Milford Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -1336,6 +1446,7 @@
     "listed": "2026-12-13"
   },
   {
+    "id": 111,
     "name": "The Communicator",
     "category": "media",
     "country": "Canada",
@@ -1348,6 +1459,7 @@
     "listed": "2026-12-12"
   },
   {
+    "id": 112,
     "name": "VERON A08/Centrum",
     "category": "club",
     "country": "Netherlands",
@@ -1360,6 +1472,7 @@
     "listed": "2026-12-12"
   },
   {
+    "id": 113,
     "name": "SETU Radio Society",
     "category": "club",
     "country": "Ireland",
@@ -1372,6 +1485,7 @@
     "listed": "2026-12-12"
   },
   {
+    "id": 114,
     "name": "Kerry Amateur Radio Group",
     "category": "club",
     "country": "Ireland",
@@ -1384,6 +1498,7 @@
     "listed": "2026-12-12"
   },
   {
+    "id": 115,
     "name": "ROAR International",
     "category": "association",
     "country": "International",
@@ -1396,6 +1511,7 @@
     "listed": "2026-12-14"
   },
   {
+    "id": 116,
     "name": "Central Wyoming Amateur Radio Club",
     "category": "club",
     "country": "United States",
@@ -1408,6 +1524,7 @@
     "listed": "2026-12-14"
   },
   {
+    "id": 117,
     "name": "VFDB Ortsverband München (Z13)",
     "category": "club",
     "country": "Germany",
@@ -1420,6 +1537,7 @@
     "listed": "2026-12-15"
   },
   {
+    "id": 118,
     "name": "Klub Krótkofalowców SP7KZK",
     "category": "club",
     "country": "Poland",
@@ -1432,6 +1550,7 @@
     "listed": "2026-12-17"
   },
   {
+    "id": 119,
     "name": "US Ragchew Network",
     "category": "digital",
     "country": "United States",
@@ -1444,6 +1563,7 @@
     "listed": "2026-12-22"
   },
   {
+    "id": 120,
     "name": "VU22DX",
     "category": "personal",
     "country": "India",
@@ -1456,6 +1576,7 @@
     "listed": "2026-12-23"
   },
   {
+    "id": 121,
     "name": "Southern Alberta Amateur Radio Club",
     "category": "club",
     "country": "Canada",
@@ -1468,6 +1589,7 @@
     "listed": "2026-12-23"
   },
   {
+    "id": 122,
     "name": "7-CALL Amateur Radio Club",
     "category": "club",
     "country": "Japan",
@@ -1480,6 +1602,7 @@
     "listed": "2026-12-25"
   },
   {
+    "id": 123,
     "name": "BITBARU BrandMeister App (PY5BK)",
     "category": "digital",
     "country": "Brazil",
@@ -1492,6 +1615,7 @@
     "listed": "2026-12-26"
   },
   {
+    "id": 124,
     "name": "ORARI Daerah Istimewa Yogyakarta",
     "category": "association",
     "country": "Indonesia",
@@ -1504,6 +1628,7 @@
     "listed": "2026-12-26"
   },
   {
+    "id": 125,
     "name": "KI4YKS",
     "category": "personal",
     "country": "United States",
