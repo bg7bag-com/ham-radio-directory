@@ -1651,5 +1651,18 @@
     "source": "email",
     "listed": "2026-12-27",
     "story": "https://bg7bag.com/steven-strickland-ki4yks/"
+  },
+  {
+    "id": 126,
+    "name": "W8LT The Amateur Radio Club at The Ohio State University",
+    "category": "club",
+    "country": "United States",
+    "region": "Ohio",
+    "website": "https://u.osu.edu/w8lt/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email",
+    "listed": "2026-12-27"
   }
 ]
