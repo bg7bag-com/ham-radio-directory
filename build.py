@@ -114,8 +114,14 @@ def main():
                 meta += f" · Verified {esc(verified)}"
             contact_link = (f' · <a href="{contact}">Contact</a>'
                             if contact else "")
+            if not website:
+                contact_link += " · No official website"
+            story = esc(e.get("story") or "")
+            if story:
+                contact_link += f' · <a href="{story}">Story</a>'
             title = f'<a href="{website}">{name}</a>' if website else name
-            parts.append(f'<li>{title}'
+            anchor = f' id="{int(entry_id):04d}"' if isinstance(entry_id, int) else ''
+            parts.append(f'<li{anchor}>{title}'
                          f'<br><span class="meta">{meta}{contact_link}</span></li>')
         parts.append("</ul>")
 

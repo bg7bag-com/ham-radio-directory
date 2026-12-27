@@ -10,7 +10,8 @@
     "language": "English",
     "verified": "2026-11",
     "source": "email",
-    "listed": null
+    "listed": null,
+    "story": "https://bg7bag.com/an-unexpected-gain-from-building-a-directory-oldham-arc/"
   },
   {
     "id": 2,
@@ -36,7 +37,8 @@
     "language": "English",
     "verified": "2026-11",
     "source": "email",
-    "listed": null
+    "listed": null,
+    "story": "https://bg7bag.com/off-grid-ham-keeping-radio-on-without-the-grid/"
   },
   {
     "id": 4,
@@ -129,12 +131,13 @@
     "language": "English",
     "verified": "2026-11",
     "source": "email",
-    "listed": null
+    "listed": null,
+    "story": "https://bg7bag.com/three-doors-into-the-hobby-ian-jackson-vk3buf/"
   },
   {
     "id": 11,
     "name": "This Is Amateur Radio",
-    "category": "association",
+    "category": "media",
     "country": "Australia",
     "region": null,
     "website": "https://thisisamateurradio.com/",
@@ -142,12 +145,13 @@
     "language": "English",
     "verified": "2026-11",
     "source": "email",
-    "listed": null
+    "listed": null,
+    "story": "https://bg7bag.com/three-doors-into-the-hobby-ian-jackson-vk3buf/"
   },
   {
     "id": 12,
     "name": "QRM Guru",
-    "category": "association",
+    "category": "media",
     "country": "Australia",
     "region": null,
     "website": "https://qrm.guru/",
@@ -155,7 +159,8 @@
     "language": "English",
     "verified": "2026-11",
     "source": "email",
-    "listed": null
+    "listed": null,
+    "story": "https://bg7bag.com/three-doors-into-the-hobby-ian-jackson-vk3buf/"
   },
   {
     "id": 13,
@@ -470,7 +475,8 @@
     "language": "Portuguese",
     "verified": "2026-11",
     "source": "form",
-    "listed": null
+    "listed": null,
+    "story": "https://bg7bag.com/rep-portugal-national-society/"
   },
   {
     "id": 37,
@@ -732,7 +738,8 @@
     "language": "English",
     "verified": "2026-11",
     "source": "form",
-    "listed": "2026-11-16"
+    "listed": "2026-11-16",
+    "story": "https://bg7bag.com/just-show-up-south-lyon/"
   },
   {
     "id": 57,
@@ -1469,7 +1476,8 @@
     "language": "Dutch",
     "verified": "2026-12",
     "source": "form",
-    "listed": "2026-12-12"
+    "listed": "2026-12-12",
+    "story": "https://bg7bag.com/veron-a08-centrum-utrecht-pi4utr/"
   },
   {
     "id": 113,
@@ -1547,7 +1555,8 @@
     "language": "English",
     "verified": "2026-12",
     "source": "email",
-    "listed": "2026-12-17"
+    "listed": "2026-12-17",
+    "story": "https://bg7bag.com/sp7kzk-website-came-back/"
   },
   {
     "id": 119,
@@ -1560,7 +1569,8 @@
     "language": "English",
     "verified": "2026-12",
     "source": "form",
-    "listed": "2026-12-22"
+    "listed": "2026-12-22",
+    "story": "https://bg7bag.com/us-ragchew-network-kq4ccm/"
   },
   {
     "id": 120,
@@ -1573,7 +1583,8 @@
     "language": "English",
     "verified": "2026-12",
     "source": "email",
-    "listed": "2026-12-23"
+    "listed": "2026-12-23",
+    "story": "https://bg7bag.com/sandesh-bhat-vu22dx/"
   },
   {
     "id": 121,
@@ -1638,6 +1649,7 @@
     "language": "English",
     "verified": "2026-12",
     "source": "email",
-    "listed": "2026-12-27"
+    "listed": "2026-12-27",
+    "story": "https://bg7bag.com/steven-strickland-ki4yks/"
   }
 ]
