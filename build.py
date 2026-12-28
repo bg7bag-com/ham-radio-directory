@@ -21,6 +21,7 @@ CATEGORY_ORDER = [
     ("personal", "Personal"),
     ("manufacturer", "Manufacturers"),
     ("digital", "Digital mode communities"),
+    ("rescue", "Rescue and emergency communications"),
 ]
 
 MONTHS = ["January", "February", "March", "April", "May", "June",

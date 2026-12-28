@@ -1666,5 +1666,18 @@
     "verified": "2026-12",
     "source": "email",
     "listed": "2026-12-27"
+  },
+  {
+    "id": 127,
+    "name": "Yokohama City Amateur Radio Emergency Communications Association — Asahi Branch (JR1YWK)",
+    "category": "rescue",
+    "country": "Japan",
+    "region": "Yokohama",
+    "website": "https://asahimusen.github.io/homepage/",
+    "contact_page": null,
+    "language": "Japanese",
+    "verified": "2026-12",
+    "source": "form",
+    "listed": "2026-12-28"
   }
 ]
