@@ -1679,5 +1679,19 @@
     "verified": "2026-12",
     "source": "form",
     "listed": "2026-12-28"
+  },
+  {
+    "id": 128,
+    "name": "HamWiki",
+    "category": "personal",
+    "country": "South Korea",
+    "region": null,
+    "website": "https://hamwiki.kr",
+    "contact_page": null,
+    "language": "Korean",
+    "verified": "2026-12",
+    "source": "email",
+    "listed": "2026-12-29",
+    "licence": "CC BY-SA 2.0 KR (content)"
   }
 ]
