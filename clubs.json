@@ -1693,5 +1693,18 @@
     "source": "email",
     "listed": "2026-12-29",
     "licence": "CC BY-SA 2.0 KR (content)"
+  },
+  {
+    "id": 129,
+    "name": "South Bay Amateur Radio Association (KU6S)",
+    "category": "club",
+    "country": "United States",
+    "region": "California",
+    "website": "https://www.sbara.org/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email",
+    "listed": "2026-12-30"
   }
 ]
