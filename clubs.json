@@ -1732,5 +1732,18 @@
     "verified": "2026-12",
     "source": "email",
     "listed": "2026-12-30"
+  },
+  {
+    "id": 132,
+    "name": "N8FQ",
+    "category": "personal",
+    "country": "United States",
+    "region": "Michigan",
+    "website": "https://n8fq.org/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email",
+    "listed": "2026-12-30"
   }
 ]
