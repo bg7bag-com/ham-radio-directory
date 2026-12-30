@@ -1719,5 +1719,18 @@
     "verified": "2026-12",
     "source": "form+email",
     "listed": "2026-12-30"
+  },
+  {
+    "id": 131,
+    "name": "Conejo Valley Amateur Radio Club (AA6CV)",
+    "category": "club",
+    "country": "United States",
+    "region": "California",
+    "website": "https://www.cvarc.org/",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email",
+    "listed": "2026-12-30"
   }
 ]
