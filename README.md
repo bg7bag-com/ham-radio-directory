@@ -1,6 +1,6 @@
 # Ham Radio Directory
 
-This is an open project on GitHub, run by BG7BAG. An open directory of amateur radio clubs, associations, rescue and emergency communications organisations, personal sites, ham media, manufacturers, and digital mode communities, maintained openly so it does not go stale the way earlier lists did.
+This is an open project on GitHub, run by BG7BAG. An open directory of amateur radio clubs, associations, rescue teams, ham media, manufacturers, digital mode communities, individuals and personal projects, maintained openly so it does not go stale the way earlier lists did.
 
 ## Why this directory exists
 
@@ -16,21 +16,21 @@ Each entry has: a permanent entry number (`id`, displayed as #0001), name, categ
 
 ## How to add, correct, or remove an entry
 
-Email is the fastest way, and no GitHub account is needed. Just send the club or site name and its official website to contact@bg7bag.com, and we will do the rest: check that the site is live and that it is the club or site's own official website, then add it.
+Email is the fastest way, and no GitHub account is needed. Just send the name and its official website to contact@bg7bag.com, and I will do the rest: check that the site is live and that it is their own official website, and confirm with them before listing it.
 
-You can also suggest a club with [this short form](https://docs.google.com/forms/d/e/1FAIpQLSfL4oMVycg5MSAW-CTKWEuv91BNxy99uddMYjEhoDFpYFMSuA/viewform) — it asks for the name, the official website, and a contact email so we can verify the suggestion with you. That email is never published.
+You can also suggest an entry with [this short form](https://docs.google.com/forms/d/e/1FAIpQLSfL4oMVycg5MSAW-CTKWEuv91BNxy99uddMYjEhoDFpYFMSuA/viewform) — it asks for the name, the official website, and a contact email so we can verify the suggestion with you. That email is never published.
 
 You can also open an issue on GitHub with the same information. Pull requests are not accepted; please open an issue instead.
 
-A suggestion does not list the entry automatically: every suggestion is checked by hand first.
+A suggestion does not list the entry: I contact them first, and list it only with their agreement.
 
-Any club, site, or outlet can ask to be corrected or removed at any time, by email or on GitHub, and we will do so promptly.
+Anyone listed can ask to be corrected or removed at any time, by email or on GitHub.
 
 ## Rules
 
 - Official websites only. No email addresses, no personal contact details.
-- Every entry is added only with the club or site's permission, and only after we have checked it by hand. We do not copy entries from other lists, and we do not add entries by scraping.
-- Permission usually comes as a reply to our email, but email is not the only way: it can also come through a submission, the site's own contact form, or a GitHub issue. In every case, no permission means no listing.
+- Every entry is added only with permission, and only after I have checked it by hand. I do not copy entries from other lists, and I do not add entries by scraping.
+- Permission usually comes as a reply to my email, but email is not the only way: it can also come through a submission, the site's own contact form, or a GitHub issue. In every case, no permission means no listing.
 - Every entry is verified before it is listed, and the verified month is shown. A site that does not reply to a verification request is not listed.
 - This directory is a listing, not an endorsement.
 
