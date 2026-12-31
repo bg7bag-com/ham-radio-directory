@@ -592,7 +592,7 @@
     "contact_page": "https://p14.darc.de/vorstand-und-funktionstraeger/",
     "language": "German",
     "verified": "2026-11",
-    "source": "form",
+    "source": "form+email",
     "listed": "2026-11-15"
   },
   {
@@ -764,7 +764,7 @@
     "contact_page": null,
     "language": "English",
     "verified": "2026-11",
-    "source": "form",
+    "source": "form+email",
     "listed": "2026-11-16"
   },
   {
@@ -1240,7 +1240,8 @@
     "verified": "2026-12",
     "source": "email",
     "repo": null,
-    "listed": "2026-12-03"
+    "listed": "2026-12-03",
+    "story": "https://bg7bag.com/from-five-operators-and-a-raspberry-pi-tgif-network/"
   },
   {
     "id": 95,
@@ -1463,7 +1464,7 @@
     "contact_page": null,
     "language": "English",
     "verified": "2026-12",
-    "source": "form",
+    "source": "form+email",
     "listed": "2026-12-12"
   },
   {
@@ -1569,7 +1570,7 @@
     "contact_page": null,
     "language": "English",
     "verified": "2026-12",
-    "source": "form",
+    "source": "form+email",
     "listed": "2026-12-22",
     "story": "https://bg7bag.com/us-ragchew-network-kq4ccm/"
   },
@@ -1610,7 +1611,7 @@
     "contact_page": null,
     "language": "Japanese",
     "verified": "2026-12",
-    "source": "form",
+    "source": "email",
     "listed": "2026-12-25"
   },
   {
@@ -1677,7 +1678,7 @@
     "contact_page": null,
     "language": "Japanese",
     "verified": "2026-12",
-    "source": "form",
+    "source": "email",
     "listed": "2026-12-28"
   },
   {
@@ -1692,7 +1693,8 @@
     "verified": "2026-12",
     "source": "email",
     "listed": "2026-12-29",
-    "licence": "CC BY-SA 2.0 KR (content)"
+    "licence": "CC BY-SA 2.0 KR (content)",
+    "story": "https://bg7bag.com/hamwiki-first-entry-from-korea/"
   },
   {
     "id": 129,

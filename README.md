@@ -38,7 +38,7 @@ Any club, site, or outlet can ask to be corrected or removed at any time, by ema
 ## Data
 
 - `clubs.json` — the directory data, one object per entry.
-- Fields: `id`, `name`, `category`, `country`, `region`, `website`, `contact_page`, `language`, `verified` (YYYY-MM), `source`, `listed` (YYYY-MM-DD or null).
+- Fields: `id`, `name`, `category`, `country`, `region`, `website`, `contact_page`, `language`, `verified` (YYYY-MM), `source`, `listed` (YYYY-MM-DD or null), and, where a story about the entry has been published, `story` (the story's URL on bg7bag.com).
 - `id` is a permanent integer assigned in true listing order and displayed as #0001. A new listing takes max(`id`)+1 over all rows. Ids never change and are never reused: a removed entry stays in the file with `"status": "removed"`, keeping its number, and is not shown in the directory.
 
 ## License
