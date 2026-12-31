@@ -1,6 +1,6 @@
 # Ham Radio Directory
 
-This is an open project on GitHub, run by BG7BAG. An open directory of amateur radio clubs, associations, rescue and emergency communications organisations, personal sites, ham media, and manufacturers, maintained openly so it does not go stale the way earlier lists did.
+This is an open project on GitHub, run by BG7BAG. An open directory of amateur radio clubs, associations, rescue and emergency communications organisations, personal sites, ham media, manufacturers, and digital mode communities, maintained openly so it does not go stale the way earlier lists did.
 
 ## Why this directory exists
 
@@ -12,7 +12,7 @@ The same data is published as a searchable directory on bg7bag.com: https://bg7b
 
 Official homepages only. This directory does **not** publish email addresses.
 
-Each entry has: a permanent entry number (`id`, displayed as #0001), name, category (club, personal, media, manufacturer, association, or rescue and emergency communications), country, official website, language, and the month it was last verified.
+Each entry has: a permanent entry number (`id`, displayed as #0001), name, category (club, personal, media, manufacturer, association, rescue and emergency communications, or digital mode community), country, official website, language, and the month it was last verified.
 
 ## How to add, correct, or remove an entry
 
