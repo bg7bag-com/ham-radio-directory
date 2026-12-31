@@ -1747,5 +1747,18 @@
     "verified": "2026-12",
     "source": "email",
     "listed": "2026-12-30"
+  },
+  {
+    "id": 133,
+    "name": "MC SDR Memory Scanner (SQ6ELC)",
+    "category": "personal",
+    "country": "Poland",
+    "region": null,
+    "website": "https://mcsdr.app",
+    "contact_page": null,
+    "language": "English",
+    "verified": "2026-12",
+    "source": "email",
+    "listed": "2026-12-31"
   }
 ]
