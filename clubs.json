@@ -1787,5 +1787,18 @@
     "verified": "2027-01",
     "source": "email",
     "listed": "2027-01-02"
+  },
+  {
+    "id": 136,
+    "name": "AKRAD – Anadolu Kesintisiz İletişim Radyo Amatörleri Derneği",
+    "category": "association",
+    "country": "Turkey",
+    "region": null,
+    "website": "https://www.akrad.org.tr/",
+    "contact_page": null,
+    "language": "Turkish",
+    "verified": "2027-01",
+    "source": "email",
+    "listed": "2027-01-02"
   }
 ]
